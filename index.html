@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>すみだモダンギフト</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    
+    <h1>すみだモダンを贈ろう</h1>
+    
+    <p>墨田区で生まれたものづくり。大切な人に贈りましょう。</p>
+    
+    <div class="filter-buttons">
+        <button onclick="filterProducts('all')">すべて</button>
+        <button onclick="filterProducts('tableware')">食器</button>
+        <button onclick="filterProducts('kitchen')">キッチン</button>
+        <button onclick="filterProducts('stationery')">文房具</button>
+    </div>
+    
+    <div class="products">
+        <!-- kaico -->
+        <div class="card" data-category="kitchen">
+            
+            <img src="img/kaico.jpg" alt="kaico ドリップケトル">
+            
+            <h2>kaico ドリップケトル</h2>
+            
+            <p>丁寧な一杯のために</p>
+            
+            <p class="price">¥12,100（税込）</p>
+            
+            <a href="https://formlady.theshop.jp/items/59465667" target="_blank">詳しく見る</a>
+            
+        </div>
+        <!-- 花蕾 -->
+        <div class="card" data-category="tableware">
+            
+            <img src="img/karai.jpg" alt="花蕾">
+            
+            <h2>花蕾</h2>
+            
+            <p>お花のある暮らしに</p>
+            
+            <p class="price">¥5,500（税込）</p>
+            
+            <a href="https://hirotaglass.shop-pro.jp/?pid=49095351" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- TAGANE箸置き -->
+        <div class="card" data-category="tableware">
+            
+            <img src="img/tagane_hasioki.jpg" alt="TAGANE箸置き">
+            
+            <h2>TAGANE 箸置き</h2>
+            
+            <p>食卓にこだわる人へ</p>
+            
+            <p class="price">¥5,940（税込）</p>
+            
+            <a href="https://tagane.jp/products/detail/24" target="_blank">詳しく見る</a>
+            
+        </div>
+        <!-- メモブロック -->
+        <div class="card" data-category="stationery">
+            
+            <img src="img/memoblock.jpg" alt="メモブロック">
+            
+            <h2>メモブロック</h2>
+            
+            <p>考える時間のお供に</p>
+            
+            <p class="price">¥1,100（税込）</p>
+            
+            <a href="https://itobindery.theshop.jp/" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- おもてなしスプレー -->
+        <div class="card" data-category="were">
+            
+            <img src="img/omotenashi.jpg" alt="おもてなしスプレー">
+            
+            <h2>おもてなしスプレー</h2>
+            
+            <p>心地よい空間づくりに</p>
+            
+            <p class="price">¥1,430（税込）</p>
+            
+            <a href="https://shop.risoken.co.jp/items/114206266" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- 金属の割り箸 -->
+        <div class="card" data-category="were">
+            
+            <img src="img/kinzokuwaribashi.jpeg" alt="金属の割り箸">
+            
+            <h2>金属の割り箸</h2>
+            
+            <p>長く愛せる道具を</p>
+            
+            <p class="price">¥11,880（税込）</p>
+            
+            <a href="https://store.makuake.com/products/8252359573728" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- 立つしゃもじ -->
+        <div class="card" data-category="were">
+            
+            <img src="img/tatusyamoji.jpg" alt="立つしゃもじ">
+            
+            <h2>立つしゃもじ</h2>
+            
+            <p>料理好きな人へ</p>
+            
+            <p class="price">¥514（税込）</p>
+            
+            <a href="https://marna.jp/shop/g/gK386W/" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- 人鳥玩具（ペンギンがんぐ） -->
+        <div class="card" data-category="were">
+            
+            <img src="img/pengingangu.jpeg" alt="人鳥玩具（ペンギンがんぐ）">
+            
+            <h2>人鳥玩具（ペンギンがんぐ）3体セット</h2>
+            
+            <p>遊び心のある暮らしに</p>
+            
+            <p class="price">¥6,600（税込）</p>
+            
+            <a href="https://rbrass-online.stores.jp/items/662b53e959c112017117793d" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- 小泉誠さんの香遣 -->
+        <div class="card" data-category="were">
+            
+            <img src="img/kayari.jpeg" alt="小泉誠さんの香遣">
+            
+            <h2>小泉誠さんの香遣</h2>
+            
+            <p>香りを楽しむ人へ</p>
+            
+            <p class="price">¥7,920（税込）</p>
+            
+            <a href="https://www.freedesign.jp/view/item/000000000526?category_page_id=ct310" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- ガラスペン acari -->
+        <div class="card" data-category="were">
+            
+            <img src="img/garasupen.jpeg" alt="ガラスペン acari">
+            
+            <h2>ガラスペン acari</h2>
+            
+            <p>書くことが好きな人へ</p>
+            
+            <p class="price">¥6,600（税込）</p>
+            
+            <a href="https://clarto102.base.shop/items/65928341" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- プロジェクトペーパー -->
+        <div class="card" data-category="were">
+            
+            <img src="img/projectpaper.jpg" alt="プロジェクトペーパー">
+            
+            <h2>プロジェクトペーパー</h2>
+            
+            <p>アイデアを書き留める人へ</p>
+            
+            <p class="price">¥638（税込）</p>
+            
+            <a href="https://www.nippon-note.co.jp/products/detail/2449" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- merippa -->
+        <div class="card" data-category="were">
+            
+            <img src="img/merippa.jpg" alt="merippa">
+            
+            <h2>merippa</h2>
+            
+            <p>おうち時間をもっと心地よく</p>
+            
+            <p class="price">¥5,500（税込）</p>
+            
+            <a href="https://merippa.com/collections/all" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- 雅ブラシ -->
+        <div class="card" data-category="were">
+            
+            <img src="img/miyabiburashi.jpg" alt="雅ブラシ">
+            
+            <h2>雅ブラシ</h2>
+            
+            <p>身だしなみを大切にする人へ</p>
+            
+            <p class="price">¥18,040（税込）</p>
+            
+            <a href="https://unobrush.official.ec/items/41620772" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- 風琴マチ名刺入れ -->
+        <div class="card" data-category="were">
+            
+            <img src="img/fuukinn.jpg" alt="風琴マチ名刺入れ">
+            
+            <h2>風琴マチ名刺入れ</h2>
+            
+            <p>新たな門出の贈り物に</p>
+            
+            <p class="price">¥5,500~（商品により異なる）（税込）</p>
+            
+            <a href="https://www.ninoworks.com/?mode=grp&gid=1995883&sort=p" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- moyai 大皿 -->
+        <div class="card" data-category="were">
+            
+            <img src="img/moyai.jpg" alt="moayai 大皿">
+            
+            <h2>moayai 大皿</h2>
+            
+            <p>食卓を囲む時間に</p>
+            
+            <p class="price">¥5,500~（商品により異なる）（税込）</p>
+            
+            <a href="https://hirotaglass.shop-pro.jp/?pid=172009052" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- KAWA-ORIGAMI -->
+        <div class="card" data-category="were">
+            
+            <img src="img/kawaorigami.jpg" alt="KAWA-ORIGAMI">
+            
+            <h2>KAWA-ORIGAMI</h2>
+            
+            <p>革小物好きへ</p>
+            
+            <p class="price">¥5,500~（商品により異なる）（税込）</p>
+            
+            <a href="https://www.ninoworks.com/?mode=grp&gid=1995883&sort=p" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- 義山百景 江戸切子  -->
+        <div class="card" data-category="were">
+            
+            <img src="img/giyamann.jpg" alt="義山百景 江戸切子 （キャンドルスタンド）">
+            
+            <h2>義山百景 江戸切子</h2>
+            
+            <p>特別な夜を彩る贈り物に</p>
+            
+            <p class="price">¥33,000（税込）</p>
+            
+            <a href="https://hirotaglass.shop-pro.jp/?pid=116185791" target="_blank">詳しく見る</a>
+            
+        </div>
+        
+        <!-- 安宅漆工店 本漆塗りマグカップ -->
+        <div class="card" data-category="kitchen">
+            
+            <img src="img/urushinuri.jpg" alt="本漆塗りマグカップ">
+            
+            <h2>本漆塗りマグカップ</h2>
+            
+            <p>コーヒー好きへ</p>
+            
+            <p class="price">¥12,320（税込）</p>
+            
+            <a href="products/urushi-mug.html">詳しく見る</a>
+            
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+       <script src="script.js"></script>
+        
+    </body>
+    
+
+    </html>
